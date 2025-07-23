@@ -1,6 +1,6 @@
 # 💫 About Me:
 🔭 I’m currently studying at Ankara University<br>
-🌱 I’m currently learning C<br>
+🌱 I’m currently learning C#<br>
 ⚡ Fun fact: Software Engineers deals more with project management than I thought.
 
 
