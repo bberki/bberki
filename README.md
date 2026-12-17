@@ -15,4 +15,4 @@ I'm a Software Engineering graduate of Ankara University, working as a Project E
 - **Software:** C# · Python · Rust · JavaScript · HTML/CSS
 
 ## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/buğra-berk-inci-978238242/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20007205)
+[![Website](https://img.shields.io/badge/Website-bberki.github.io-181717?logo=github&logoColor=white)](https://bberki.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/buğra-berk-inci-978238242/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20007205)
